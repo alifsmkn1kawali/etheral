@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#06142a" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#e9f6ff" media="(prefers-color-scheme: light)">
+<title>Ethereal SMP | Server Minecraft Bedrock Indonesia</title>
+<meta name="description" content="Ethereal SMP, server Minecraft Bedrock dengan dungeon, RPG, quest, clan, dan komunitas yang ramah. Salin IP, masuk, dan mulai petualanganmu.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Ethereal SMP">
+<meta property="og:title" content="Ethereal SMP | Server Minecraft Bedrock Indonesia">
+<meta property="og:description" content="Dungeon, RPG, quest, clan, dan ekonomi pemain. Main sekarang di Ethereal SMP.">
+<meta property="og:image" content="/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Ethereal SMP - Server Minecraft Bedrock">
+<meta property="og:image:secure_url" content="/assets/og-image.jpg">
+<meta property="og:url" content="/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ethereal SMP | Server Minecraft Bedrock Indonesia">
+<meta name="twitter:description" content="Dungeon, RPG, quest, clan, dan ekonomi pemain. Main sekarang di Ethereal SMP.">
+<meta name="twitter:image" content="/assets/og-image.jpg">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="/assets/etherial.jpeg" type="image/jpeg">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/styles.css?v=20261212e">
+</head>
+<body>
+<div id="gate" aria-label="Memuat"><div><img class="lgi" alt="Ethereal SMP"><div class="ld"><i></i></div><button class="btn" id="enter" type="button" hidden>Ketuk untuk masuk</button></div></div>
+<div id="prog"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<header><div class="dock">
+<div class="dk-top">
+<a class="brand" href="/beranda" aria-label="Ethereal SMP, ke beranda"><img class="lgi" alt="" width="63" height="42"></a>
+<button type="button" class="srvchip" id="srvchip" data-s="wait" aria-label="Status server, ketuk untuk lihat detail"><i aria-hidden="true"></i><b id="chipstxt" aria-live="polite">Cek server</b></button>
+<button class="snd" id="snd" type="button" aria-pressed="true">
+<svg width="24" height="24" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true" fill="currentColor"><path d="M1 4h2v4H1zM3 3h1v6H3zM4 2h1v8H4zM5 1h1v10H5z"/><path class="wave" d="M7 4h1v4H7zM9 2h1v1h1v6h-1v1H9V9h1V3H9z"/><path class="mute" d="M7 4h1v1H7zm1 1h1v1H8zm1 1h1v1H9zm1 1h1v1h-1zm0-3h1v1h-1zM9 5h1v1H9zM8 6h1v1H8zM7 7h1v1H7z"/></svg>
+<span class="sr snd-t">Suara: ON</span></button>
+</div>
+<nav class="links menu nav" aria-label="Menu utama"></nav>
+</div></header>
+<div class="tick" aria-label="Pengumuman"><div id="tk"></div></div>
+<div class="webbar" id="webbar" role="status" hidden><b>Website sedang offline</b><span id="webbar-note">Kami sedang melakukan perbaikan. Coba lagi nanti.</span></div>
+<nav class="tabbar nav" aria-label="Navigasi aplikasi"></nav>
+
+<main>
+<section class="page" data-p="beranda"><div class="wrap">
+<div class="hero">
+<div class="hero-art" id="stage"><img class="lgi" id="logo" alt="Logo Ethereal SMP"></div>
+<span class="hello">Selamat datang!</span>
+<h1 id="h1" aria-label="Ethereal SMP"></h1>
+<p class="lead">Ethereal SMP hadir! Server Minecraft Bedrock dengan dungeon, RPG, quest, clan, dan komunitas yang ramah. Salin IP, masuk, dan mulai petualanganmu.</p>
+<div class="srv slab" id="srv" data-s="wait">
+<div class="srv-top"><span id="srvico"></span><div class="srv-name"><b>Ethereal SMP</b><span class="status" role="status"><i></i><span id="stxt">Mengecek server...</span></span></div><div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
+<div class="srv-body">
+<div class="addr-2">
+<button type="button" class="addr" data-copy="b"><span><small>Alamat server Bedrock</small><b id="ip"></b></span></button>
+<button type="button" class="addr" data-copy="p"><span><small>Port</small><b id="port"></b></span></button>
+</div>
+<div class="srv-foot"><span>Versi <b id="mc"></b></span><span id="ver"></span></div>
+</div></div>
+<div class="cta"><a class="btn" href="/join">Cara join</a><a class="btn gold" href="/rank">Lihat rank</a></div>
+</div>
+<div class="duo">
+<div class="box slab"><h2>Gabung komunitas</h2><p>Info update, event, dan pengumuman terbaru ada di grup WhatsApp dan Discord Ethereal SMP.</p><div class="btns row"><a class="btn green" data-ln="group" target="_blank" rel="noopener">Gabung Grup WhatsApp</a><a class="btn gold" data-ln="discord" target="_blank" rel="noopener">Gabung Discord</a></div></div>
+<div class="box slab"><h3>Sudah mau join?</h3><p>Isi nick, lalu kabari owner. Pesannya terisi otomatis.</p><div class="btns"><input type="text" class="nick" placeholder="Nick Minecraft kamu" maxlength="16" aria-label="Nick Minecraft" autocomplete="off"><a class="btn" data-wa="join" target="_blank" rel="noopener">Kabari owner via WhatsApp</a></div></div>
+</div>
+<div class="head sub feature-head"><h2>Fitur server</h2><p>Semua yang bisa kamu lakukan di Ethereal SMP.</p></div>
+<div class="feat" id="feat"></div>
+<div class="head sub medhead"><h2>Media Ethereal SMP</h2><p>Gabung Discord, lalu ikuti TikTok kami.</p></div>
+<div class="media" id="media"></div>
+<div class="tiles" id="tiles"></div>
+<div class="stats" id="stats"></div>
+</div></section>
+
+<section class="page" data-p="rank" hidden><div class="wrap">
+<div class="head"><h2>Daftar rank</h2><p>Pilih rank, isi nick Minecraft, lalu tombol beli membuka WhatsApp owner dengan pesan yang sudah terisi.</p></div>
+<div class="shop"><div class="rtabs" id="rtabs" role="tablist" aria-label="Pilih rank"></div>
+<div><div class="rpanel slab" id="rpanel" role="tabpanel"></div></div></div>
+<div class="calc slab" id="calc" hidden><h3>Kalkulator upgrade</h3><div class="cols"><label>Rank sekarang<select id="c1"></select></label><label>Rank tujuan<select id="c2"></select></label></div><p id="cr"></p></div>
+</div></section>
+
+<section class="page" data-p="join" hidden><div class="wrap">
+<div class="head"><h2>Cara join</h2><p>Ikuti langkahnya sampai masuk ke spawn.</p></div>
+<div class="steps" id="steps"></div>
+<div class="quick"><button type="button" class="btn" data-copy="b">Salin IP Bedrock</button><button type="button" class="btn gold" data-copy="p">Salin Port</button></div>
+<div class="box slab ask"><h3>Belum bisa main?</h3><p>Sudah masuk tapi belum bisa main? Kirim nick kamu ke owner lewat WhatsApp.</p><div class="btns row"><input type="text" class="nick" placeholder="Nick Minecraft kamu" maxlength="16" aria-label="Nick Minecraft" autocomplete="off"><a class="btn green" data-wa="join" target="_blank" rel="noopener">Kabari owner via WhatsApp</a></div></div>
+</div></section>
+
+<section class="page" data-p="tim" hidden><div class="wrap">
+<div class="head"><h2>Tim di balik Ethereal SMP</h2><p>Kalau ada masalah di server, mereka yang kamu cari.</p></div>
+<div class="staff" id="staffg"></div>
+</div></section>
+
+<section class="page" data-p="aturan" hidden><div class="wrap">
+<div class="head"><h2>Aturan server</h2><p>Biar main tetap seru untuk semua orang.</p></div>
+<div class="rules" id="rules"></div>
+<p class="toxic" id="toxic"></p>
+<div class="sanksi slab"><p id="sanksi"></p><ol aria-label="Tingkat sanksi"><li>Ban 3 hari</li><li>Ban permanen</li></ol></div>
+<div class="owner slab"><span id="ownico"></span><div class="who"><h3 id="ownname"></h3><p>(Order Rank, Report Bug, &amp; Info Server)</p></div><div class="act"><a class="btn green" data-wa="owner" target="_blank" rel="noopener">Chat owner di WhatsApp</a></div></div>
+<div class="head sub"><h2>Pertanyaan umum</h2><p>Jawaban cepat sebelum kamu tanya owner.</p></div>
+<div class="acc" id="faq"></div>
+</div></section>
+</main>
+<div class="ground"></div>
+<footer><div class="wrap"><div class="fgrid">
+<div class="fcol fbrand"><img class="lgi" alt="Ethereal SMP" width="72" height="48"><p>Ethereal SMP bukan produk resmi Mojang atau Microsoft. Order rank, report bug, dan info server lewat WhatsApp owner.</p></div>
+<div class="fcol"><h4>Alamat server</h4>
+<div class="faddr2"><button type="button" class="faddr" data-copy="b"><small>IP Bedrock</small><b id="fbip"></b></button><button type="button" class="faddr" data-copy="p"><small>Port Bedrock</small><b id="fbport"></b></button></div></div>
+<div class="fcol"><h4>Navigasi cepat</h4><nav class="fnav" aria-label="Navigasi cepat"><a href="/beranda">Beranda</a><a href="/rank">Rank</a><a href="/join">Cara join</a><a href="/tim">Tim</a><a href="/aturan">Aturan</a></nav></div>
+<div class="fcol"><h4>Komunitas</h4><nav class="flinks" aria-label="Media sosial"><a data-ln="group" target="_blank" rel="noopener">Grup WhatsApp</a><span id="fmedia"></span></nav></div>
+</div></div></footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<dialog class="more-sheet" id="more-sheet" aria-labelledby="more-title">
+  <div class="sheet-head"><b id="more-title">Lainnya</b><button type="button" class="sheet-x" id="more-close" aria-label="Tutup">×</button></div>
+  <div class="sheet-body">
+    <nav class="sheet-nav nav" id="sheet-nav" aria-label="Halaman lain"></nav>
+    <p class="sheet-label">Alamat server</p>
+    <div class="sheet-copy">
+      <button type="button" class="btn" data-copy="b">Salin IP Bedrock</button>
+      <button type="button" class="btn gold" data-copy="p">Salin Port</button>
+    </div>
+    <p class="sheet-label">Komunitas</p>
+    <div class="sheet-copy stack">
+      <a class="btn green" data-ln="group" target="_blank" rel="noopener">Grup WhatsApp</a>
+      <a class="btn gold" data-ln="discord" target="_blank" rel="noopener">Discord</a>
+    </div>
+    <p class="sheet-label">Pengaturan</p>
+    <button type="button" class="sheet-row" id="sheet-sound" aria-pressed="true"><span>Suara</span><b>ON</b></button>
+  </div>
+</dialog>
+
+<!-- urutan penting: expiry -> data -> app/ui, semua defer -->
+<script defer src="/js/expiry.js?v=20261213b"></script>
+<script defer src="/js/data.js?v=20261212e"></script>
+<script defer src="/js/app.js?v=20261212e"></script>
+</body>
+</html>
